@@ -1,0 +1,2 @@
+# Core lessons use the Python standard library.
+# Optional project dependencies can be added per project README.
